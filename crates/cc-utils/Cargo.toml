@@ -1,0 +1,20 @@
+[package]
+name = "cc-utils"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[features]
+default = []
+sqlite = ["dep:cc-db-sqlite", "dep:cc-csv-sqlite"]
+sqlserver = ["dep:cc-db-sqlserver"]
+full = ["sqlite", "sqlserver"]
+
+[dependencies]
+cc-core.workspace = true
+cc-models.workspace = true
+cc-db.workspace = true
+cc-app.workspace = true
+cc-db-sqlite = { workspace = true, optional = true }
+cc-csv-sqlite = { workspace = true, optional = true }
+cc-db-sqlserver = { workspace = true, optional = true }

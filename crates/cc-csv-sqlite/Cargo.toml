@@ -1,0 +1,14 @@
+[package]
+name = "cc-csv-sqlite"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+cc-core.workspace = true
+cc-db.workspace = true
+csv = "1"
+
+[dev-dependencies]
+cc-db-sqlite.workspace = true

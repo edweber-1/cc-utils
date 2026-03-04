@@ -1,0 +1,17 @@
+[workspace]
+members = ["crates/*"]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "Unlicense"
+
+[workspace.dependencies]
+cc-core = { path = "crates/cc-core", version = "0.1.0" }
+cc-models = { path = "crates/cc-models", version = "0.1.0" }
+cc-db = { path = "crates/cc-db", version = "0.1.0" }
+cc-db-sqlite = { path = "crates/cc-db-sqlite", version = "0.1.0" }
+cc-csv-sqlite = { path = "crates/cc-csv-sqlite", version = "0.1.0" }
+cc-db-sqlserver = { path = "crates/cc-db-sqlserver", version = "0.1.0" }
+cc-app = { path = "crates/cc-app", version = "0.1.0" }
